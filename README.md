@@ -1,8 +1,8 @@
 <h1 align="center">Hi, I'm Dheeraj 👋</h1>
 
 <p align="center">
-  Software engineer who started with JavaScript (React, Node.js) and now builds <b>machine learning and data apps in Python</b>:<br>
-  computer vision, forecasting and recommender systems, deployed as interactive Streamlit apps.
+  Software engineer with <b>9.5 years of professional experience in web and product development</b>, now also building<br>
+  <b>machine learning and data apps in Python</b>: computer vision, forecasting and recommender systems, deployed as interactive Streamlit apps.
 </p>
 
 <p align="center">
@@ -10,6 +10,14 @@
 </p>
 
 ---
+
+## 👨‍💻 About me
+
+- 💼 Currently at **Opella**; earlier at **Evoke Technologies** and **Tata Consultancy Services**
+- 🧩 Full-stack background in Node.js, React and MongoDB; Microsoft Certified Azure Developer Associate
+- 🤖 Building end-to-end AI/ML projects, from data cleaning and modelling to deployed apps
+- 🎓 Jawaharlal Nehru Technological University (2012–2016), first class with distinction
+- 📍 India
 
 ## 🚀 Featured AI / ML projects
 
@@ -55,7 +63,23 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)
+
+## 📜 Certifications
+
+| Certification | Issued by | Year |
+|---|---|---|
+| Azure Developer Associate | Microsoft | 2022 |
+| Full Stack MERN Developer | GUVI Geek Networks | 2021 |
+| Docker Essentials: A Developer Introduction | IBM | 2019 |
+| IBM Blockchain Foundation Developer | IBM | 2019 |
+
+## 🏆 Recognition
+
+- **Pat on the Back Award**, Evoke Technologies (2021)
+- **Star of the Month Award**, Tata Consultancy Services (2020)
 
 ## 🌐 Earlier web projects
 
