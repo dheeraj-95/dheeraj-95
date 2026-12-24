@@ -7,7 +7,6 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/dheeraj-gumudavelli/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Dheeraj%20Gumudavelli-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://twitter.com/Dheeraj37086597"><img alt="X (Twitter)" src="https://img.shields.io/badge/X-@Dheeraj37086597-000000?style=for-the-badge&logo=x&logoColor=white"></a>
 </p>
 
 ---
@@ -67,9 +66,3 @@
 - **[Hall booking](https://github.com/dheeraj-95/hallbooking)**: Express API for booking halls, with JSON-schema validation
 - **[Node.js file system](https://github.com/dheeraj-95/nodejs-filesystem)**: Express API that creates and lists timestamped files
 
-## 📊 GitHub stats
-
-<p align="center">
-  <img height="165" alt="Dheeraj's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=dheeraj-95&show_icons=true&hide_border=true&count_private=true&theme=default" />
-  <img height="165" alt="Dheeraj's top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dheeraj-95&layout=compact&hide_border=true&theme=default" />
-</p>
